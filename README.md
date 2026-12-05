@@ -134,18 +134,21 @@ Turn on **Make StemDeck available on your network** in Settings and scan the QR 
 
 Changes since the fork from StemDeck 0.20.0:
 
-- **A redesigned desktop layout:** a top bar with Add songs, Guide, Alerts and Settings in place of the icon rail; a collapsible sidebar with Browse library, Importing, Favorites, Setlists, Recently played and Trash; resizable columns; stem lanes with their controls in the lane headers; a footer with the transport, Record, and a practice group of Repeat, Loop, Speed, Key and Click; song tools in tabs (Lyrics, Up Next, Tempo, EQ, Details, with More for tabs that do not fit).
-- **Browse library** with sort, filter, My order (kept on the server, shared by every device), grid and list views, multi-select, one song menu everywhere with right-click and Undo, and the import queue as a view.
+- **A redesigned desktop layout:** a top bar with Add song, Guide, Alerts and Settings in place of the icon rail; a collapsible sidebar with Browse library, Importing, Favorites, Setlists and Recently played, and the Trash at its foot; resizable columns; stem lanes with their controls in the lane headers; a footer with the transport, Record, and a practice group of Repeat, Loop, Speed, Key, Click and Count-in; song tools in tabs (Lyrics, Up Next, Tempo, EQ, Details, with More for tabs that do not fit).
+- **Browse library** with sort, filter, My order (kept on the server, so every device using it sees the same order), grid and list views, multi-select, one song menu everywhere with right-click and Undo, and the import queue as a view with details for failed imports.
+- **Batch import:** review a set of links, files or a folder before queuing them.
 - **Setlists, Up Next and Repeat,** including setlists made from folders and folders made from setlists.
 - **Previous and Next** through play history, and **Back** and **Forward** (Alt ← and Alt →) through the songs you looked at.
 - **Stage mode** with Play along and Sing along looks.
-- **My part,** section blocks with loop from the block, and exact loop times.
+- **My part,** and section blocks over the lanes that you can loop from; exact loop times now sit in the Loop options.
 - **Song versions** and **Extract more stems**, using the audio the song was separated from.
-- **Recorded takes** on recording tracks, mixed into exports.
+- **Recorded takes** on recording tracks, mixed into exports, and takes filmed with a camera and exported as MP4.
 - **A constant-tempo beat grid** with a follow-the-band mode, tempo tools and click sounds.
-- **A graph EQ** per lane and on the master, with suggested settings, and loudness-target mastering for exports.
+- **A graph EQ** per lane and on the master, with suggested settings, and loudness-target mastering for mix and video exports.
 - **Song bundle export** for other players, and MP3 stem storage as an option.
-- **Settings with Appearance,** themes and fonts.
+- **Lyrics transcribed on demand** for songs that have none, and lyrics you can edit.
+- **A speed fader** from 0.50x to 1.00x with an exact-speed box, and media keys and OS media controls.
+- **Settings with Appearance:** themes, fonts and a cover colour wash.
 - **https by default in `run.sh`**, with a certificate made once and then reused.
 
 
