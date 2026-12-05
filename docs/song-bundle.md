@@ -77,7 +77,7 @@ StemDeck's `metadata.json` for the job, as written, less what only the library i
 
 Each section is `{ "id", "name", "start", "end", "color", "kind" }`. `start` and `end` are seconds. `kind` is one of `intro`, `outro`, `break`, `bridge`, `inst`, `solo`, `verse`, `chorus`, `part`, or absent. `sections_source` says whether they were detected or set by hand.
 
-Fields not listed here may appear and may change between StemDeck releases. Do not depend on them.
+Fields not listed here may appear and may change between StemDeck versions. Do not depend on them.
 
 ## beats.json
 
