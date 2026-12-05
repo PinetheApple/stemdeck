@@ -531,7 +531,7 @@ TIMEOUT_ARTIST_LOOKUP = _env_int("STEMDECK_TIMEOUT_ARTIST_LOOKUP", 8)
 ARTIST_LOOKUP_GRACE_SEC = _env_int("STEMDECK_ARTIST_LOOKUP_GRACE_SEC", 2)
 # Wikimedia asks every client to name itself and a way to reach its maker.
 ARTIST_LOOKUP_USER_AGENT = (
-    "StemDeck (https://github.com/stemdeckapp/stemdeck; self-hosted stem separation)"
+    "StemDeck (https://github.com/PinetheApple/stemdeck; self-hosted stem separation)"
 )
 # A search and one entity fetch for its hits come to well under this; an
 # answer bigger than it is not one worth parsing.
@@ -582,7 +582,7 @@ def _musicbrainz_user_agent() -> str:
         release = str(version).split("+", 1)[0] or "dev"
     except Exception:
         release = "dev"
-    return f"StemDeck/{release} ( https://github.com/stemdeckapp/stemdeck )"
+    return f"StemDeck/{release} ( https://github.com/PinetheApple/stemdeck )"
 
 
 MUSICBRAINZ_USER_AGENT = _musicbrainz_user_agent()
@@ -689,7 +689,7 @@ WORK_YEAR_SLACK = 1
 # clients to name themselves and link their homepage.
 LRCLIB_API = "https://lrclib.net/api"
 LRCLIB_USER_AGENT = (
-    "StemDeck (https://github.com/stemdeckapp/stemdeck; self-hosted stem separation)"
+    "StemDeck (https://github.com/PinetheApple/stemdeck; self-hosted stem separation)"
 )
 LYRICS_FILE = "lyrics.json"
 # When LRCLIB was asked and no version was kept: the versions it had, for the

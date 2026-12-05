@@ -3311,7 +3311,7 @@ function wireWidgets() {
 
 const FALLBACK_VERSION = "0.1.0";
 let currentVersion = FALLBACK_VERSION;
-const RELEASES_URL = "https://github.com/stemdeckapp/stemdeck/releases";
+const RELEASES_URL = "https://github.com/PinetheApple/stemdeck/releases";
 // The releases LIST, not /releases/latest. GitHub defines "latest" as the most
 // recent NON-PRERELEASE release, so the moment a version ships with the
 // pre-release box ticked it becomes invisible here and nobody is ever told an
@@ -3332,7 +3332,7 @@ const RELEASES_URL = "https://github.com/stemdeckapp/stemdeck/releases";
 // It also 404s while every release is a pre-release, which is the correct
 // answer to "is there an update" at that moment.
 const RELEASES_API =
-  "https://api.github.com/repos/stemdeckapp/stemdeck/releases/latest";
+  "https://api.github.com/repos/PinetheApple/stemdeck/releases/latest";
 const DISMISSED_UPDATE_KEY = "stemdeck.dismissed_update";
 
 // The full GitHub release object from the last successful update check, used to
@@ -3724,7 +3724,7 @@ async function openReleaseDialog() {
   const serverMode = !window.__TAURI__?.core?.invoke;
   if (serverMode) {
     const tag = normalizeVersion(latestRelease.tag_name);
-    if (dockerCmd) dockerCmd.textContent = `docker pull ghcr.io/stemdeckapp/stemdeck:${tag}`;
+    if (dockerCmd) dockerCmd.textContent = `docker pull ghcr.io/pinetheapple/stemdeck:${tag}`;
     docker?.classList.remove("hidden");
     download?.classList.add("hidden");
   } else if (download) {
