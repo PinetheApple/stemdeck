@@ -2,11 +2,11 @@
 
 <sub>[Back to the README](../README.md)</sub>
 
-Every way to run StemDeck from this repository: the macOS app, a web server on any platform, Docker and Unraid.
+Every way to run StemDeck from this repository: a web server on any platform, Docker, and the macOS app. This fork publishes no releases or container images, so each of these builds from your own checkout.
 
 ### macOS Native App
 
-Requires Rust, Node.js, and Python 3.12. Builds a self-contained `.app` that downloads its own runtime on first launch.
+Requires Rust, Node.js, and Python 3.12. Builds a self-contained `.app` that downloads its own runtime on first launch. The fork is tested on Linux; this build is kept from the original project and is not tested here.
 
 ```sh
 # First time only: add the cross-compilation targets
@@ -53,7 +53,7 @@ Optional, for song identification with an AcoustID key: an FFmpeg built with chr
 #### macOS / Linux (one-shot)
 
 ```sh
-git clone https://github.com/stemdeckapp/stemdeck stemdeck && cd stemdeck
+git clone https://github.com/PinetheApple/stemdeck stemdeck && cd stemdeck
 ./run.sh setup     # installs ffmpeg + uv, runs uv sync
 ./run.sh start
 ```
@@ -82,7 +82,7 @@ Install prerequisites:
 - [ffmpeg](https://ffmpeg.org/download.html): `winget install Gyan.FFmpeg` (or Chocolatey: `choco install ffmpeg`)
 
 ```powershell
-git clone https://github.com/stemdeckapp/stemdeck stemdeck; cd stemdeck
+git clone https://github.com/PinetheApple/stemdeck stemdeck; cd stemdeck
 uv sync
 uv run uvicorn app.main:app --host 127.0.0.1 --port 8000 --timeout-graceful-shutdown 5
 ```
@@ -104,7 +104,7 @@ uv run uvicorn app.main:app --host 127.0.0.1 --port 8000 --timeout-graceful-shut
 #### Manual (any platform)
 
 ```sh
-git clone https://github.com/stemdeckapp/stemdeck stemdeck && cd stemdeck
+git clone https://github.com/PinetheApple/stemdeck stemdeck && cd stemdeck
 uv sync
 uv run uvicorn app.main:app --reload --timeout-graceful-shutdown 5
 ```
@@ -122,28 +122,21 @@ docker compose -f build/docker-compose.yml up --build
 
 Stems land in `./jobs/` on the host. Demucs weights are cached in a named volume so they don't re-download on rebuild. Note: no GPU passthrough on macOS Docker.
 
-A prebuilt image is published to GHCR. Tags: `edge` (rolling, rebuilt on every merge to main), `latest` (newest stable release), and `X.Y.Z` (pinned to a release).
+To run the image without Compose, build it once and start it with `docker run`:
 
 ```sh
+docker build -f build/Dockerfile -t stemdeck .
 docker run -d --name stemdeck -p 8000:8000 \
   -v /path/to/jobs:/app/jobs \
   -v /path/to/cache:/cache \
-  -e STEMDECK_PERSIST_LIBRARY=1 \
-  ghcr.io/stemdeckapp/stemdeck:edge
+  stemdeck
 ```
+
+The library is kept unless you turn on **Automatically delete finished tracks** in Settings, so tracks are never deleted on their own.
 
 On a bridge network (the default) the container only sees its own internal address, so Settings > Network has nothing a phone can open. Add `-e STEMDECK_PUBLIC_URL=https://stemdeck.example.net` (the address other devices actually use) to show that instead; see [Configuration](configuration.md).
 
-On a Linux host with an NVIDIA GPU (driver + NVIDIA Container Toolkit installed), add `--runtime=nvidia -e NVIDIA_VISIBLE_DEVICES=all` and StemDeck auto-detects CUDA. The image already bundles CUDA-enabled torch, so no separate CUDA install is needed.
-
-#### Unraid
-
-StemDeck is available in Unraid Community Applications: open **Apps**, search "StemDeck", and install. Map the two volumes to persistent appdata paths:
-
-- `/app/jobs` -> `/mnt/user/appdata/stemdeck/jobs` (library + stems)
-- `/cache` -> `/mnt/user/appdata/stemdeck/cache` (model weights)
-
-The library is persistent by default (`STEMDECK_PERSIST_LIBRARY=1`), so tracks are never auto-deleted. For GPU acceleration, install the **Nvidia Driver** plugin, then set the container's Extra Parameters to `--runtime=nvidia` (the `NVIDIA_VISIBLE_DEVICES` and `NVIDIA_DRIVER_CAPABILITIES` variables are already in the template). CPU-only works with no extra configuration.
+On a Linux host with an NVIDIA GPU (driver + NVIDIA Container Toolkit installed), add `--runtime=nvidia -e NVIDIA_VISIBLE_DEVICES=all` and StemDeck auto-detects CUDA. The image installs the CUDA-enabled torch wheels from PyPI, so no separate CUDA install is needed.
 
 #### `run.sh` control script
 

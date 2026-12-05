@@ -17,8 +17,10 @@
 | `STEMDECK_FFPROBE` | `ffprobe` | Path to the ffprobe executable. |
 | `STEMDECK_FPCALC` | `fpcalc` | Path to Chromaprint's fpcalc, used for song fingerprinting when FFmpeg has no chromaprint muxer. |
 | `STEMDECK_MAX_DURATION_SEC` | `1200` | Reject audio longer than this (seconds). |
-| `STEMDECK_JOB_TTL_SECONDS` | `86400` | How long to keep job dirs on disk. |
-| `STEMDECK_MAX_PENDING_JOBS` | `3` | Max queued jobs before returning 503. |
+| `STEMDECK_PERSIST_LIBRARY` | (none) | `0` turns **Automatically delete finished tracks** on for an install that has not saved that setting; unset or any other value keeps every track. A choice saved in Settings wins. `run.sh` sets `1`. |
+| `STEMDECK_JOB_TTL_SECONDS` | (none) | Seeds the number of days **Automatically delete finished tracks** waits (rounded to days, 1 to 365) when that setting has not been saved; unset, 30 days. |
+| `STEMDECK_MAX_PENDING_JOBS` | `20` | Max queued uploads (1 to 200) before returning 503. |
+| `STEMDECK_MAX_PENDING_URL_JOBS` | `200` | Max queued link imports (1 to 500). |
 | `STEMDECK_STEM_FORMAT` | `wav` | How new songs' stems are stored: `wav` or `mp3`. Songs already in the library keep their format. A choice saved in Settings wins over this. |
 | `STEMDECK_STEM_MP3_KBPS` | `128` | MP3 stem bitrate: `128`, `192` or `256` (constant bitrate). Used only with `mp3`. |
 | `STEMDECK_TIMEOUT_FFMPEG` | `300` | ffmpeg subprocess timeout (seconds). |

@@ -39,7 +39,7 @@ into `<TORCH_HOME>/whisper`, or during desktop setup when transcription would
 run, and are verified by Whisper's own SHA-256 check. Not bundled in StemDeck
 installers.
 
-## UVR-MDX-NET Karaoke 2 (on-demand lead/backing vocal split, #275)
+## UVR-MDX-NET Karaoke 2 (on-demand lead/backing vocal split)
 
 - **File**: `UVR_MDXNET_KARA_2.onnx`
 - **Distributed via**: `audio-separator` (PyPI, MIT,

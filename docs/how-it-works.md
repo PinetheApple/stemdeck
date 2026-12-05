@@ -18,7 +18,7 @@ never uploaded. These are the only things it sends, and where:
 | Discogs | A band or artist name you type | When you search for a name Wikipedia does not have, only with a Discogs token saved |
 | Wikimedia Commons | A photo's file name and your IP | When About this song shows a band or work photo |
 | YouTube, or the site you import from | The link or search text you enter | When you import from a link or a search |
-| GitHub | Your IP | When StemDeck checks for updates as it opens |
+| GitHub | Your IP | When StemDeck checks the original project's latest release as it opens; a build from source is never offered that release |
 | Model downloads | Only your IP | Once per model, at desktop setup or on first use |
 
 Nothing else is sent. The page never talks to Discogs itself: your token stays on the server,
@@ -39,7 +39,7 @@ their tags on MusicBrainz.
 Lyrics come from the file's own tags first. Failing that, they are looked up on LRCLIB by the
 song the track was identified as. If neither has any and **Transcribe lyrics** allows it, they
 are transcribed from the separated vocals on your computer with Whisper. **Auto** does this only
-on an NVIDIA GPU.
+on an NVIDIA GPU, or on an AMD GPU driven by a ROCm build of torch on Linux.
 
 Opening a song in the Lyrics view keeps the file's own lyrics on the server when it has none,
 and keeps what a lookup finds. If the server refuses, it is not asked again until you press
@@ -69,7 +69,7 @@ songs, and any song with a vocal split, lyrics timing or transcription running.
 
 **Registry.** The library is one file, `registry.json`: every finished song on disk, plus the
 queue, the stopped songs and the songs in the Trash.
-Settings, Registry shows it read-only. See [Troubleshooting](troubleshooting.md#layout-on-disk)
+Settings, Library shows it read-only. See [Troubleshooting](troubleshooting.md#layout-on-disk)
 for the folder layout.
 
 **Logs.** Settings, Logs shows where the log files are and the last hour of each, read-only:
@@ -91,9 +91,8 @@ details to your clipboard.
 
 ## Updates
 
-On the Windows desktop app most releases update in place. A release that changes the bundled
-runtime is a full download instead: download it, unzip it and run it. Your library stays as it
-is.
+This fork publishes no releases. To update a checkout, pull `main`, run `uv sync`, and restart
+with `./run.sh restart`; for Docker, rebuild the image. Your library stays as it is.
 
 ## Phones and the "not private" warning
 

@@ -2,7 +2,7 @@
 
 <sub>[Back to the README](../README.md)</sub>
 
-The endpoints the web app itself uses. They are not a stable public interface and can change between releases.
+The endpoints the web app itself uses. They are not a stable public interface and can change at any commit.
 
 | Method | Path | Purpose |
 |---|---|---|

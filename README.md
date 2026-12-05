@@ -2,27 +2,6 @@
 
 <img src="imgs/stemdeck-svg-assets/stemdeck-logo-stacked.svg" alt="StemDeck" width="515" />
 
-
-<div align="center">
-  <a href="https://github.com/stemdeckapp/stemdeck/actions/workflows/ci.yml"><img src="https://github.com/stemdeckapp/stemdeck/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
-  <a href="https://github.com/stemdeckapp/stemdeck/stargazers"><img src="https://img.shields.io/github/stars/stemdeckapp/stemdeck?style=flat-square" alt="GitHub Stars"></a>
-  <a href="https://github.com/stemdeckapp/stemdeck/releases"><img src="https://img.shields.io/github/downloads/stemdeckapp/stemdeck/total?style=flat-square&color=52c65f" alt="Total Downloads"></a>
-  <a href="https://github.com/stemdeckapp/stemdeck/releases/latest"><img src="https://img.shields.io/github/v/release/stemdeckapp/stemdeck?style=flat-square" alt="Latest Release"></a>
-  <a href="https://github.com/stemdeckapp/stemdeck/blob/main/LICENSE"><img src="https://img.shields.io/github/license/stemdeckapp/stemdeck?style=flat-square" alt="License"></a>
-</div>
-
-<br>
-
-<p align="center"><sub>JOIN THE COMMUNITY</sub></p>
-<div align="center">
-  <a href="https://github.com/stemdeckapp/stemdeck"><img src="https://img.shields.io/badge/GitHub-stemdeckapp-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a>
-  <a href="https://discord.gg/YhCKsjhcwB"><img src="https://img.shields.io/badge/Discord-Join-5865F2?style=flat-square&logo=discord&logoColor=white" alt="Discord"></a>
-  <a href="https://www.reddit.com/r/StemDeckApp/"><img src="https://img.shields.io/badge/Reddit-r%2FStemDeckApp-FF4500?style=flat-square&logo=reddit&logoColor=white" alt="Reddit"></a>
-  <a href="https://www.instagram.com/stemdeck"><img src="https://img.shields.io/badge/Instagram-stemdeck-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram"></a>
-  <a href="https://x.com/StemDeckApp"><img src="https://img.shields.io/badge/X-StemDeckApp-000000?style=flat-square&logo=x&logoColor=white" alt="X"></a>
-  <a href="https://stemdeck.app"><img src="https://img.shields.io/badge/Website-stemdeck.app-000000?style=flat-square&logo=safari&logoColor=white" alt="Website"></a>
-</div>
-
 </div>
 
 <br>
@@ -33,75 +12,47 @@
 </p>
 
 <p align="center">
-  <a href="#download"><img src="https://img.shields.io/badge/Download-free-f4b740?style=for-the-badge" alt="Download, free"></a>
-  <a href="https://github.com/stemdeckapp/stemdeck/releases/latest"><img src="https://img.shields.io/github/v/release/stemdeckapp/stemdeck?style=for-the-badge&label=latest&color=2e3942" alt="Latest release"></a>
-</p>
-
-<p align="center">
-  <a href="#download"><b>Download</b></a> &nbsp;·&nbsp;
+  <a href="#run-it"><b>Run it</b></a> &nbsp;·&nbsp;
   <a href="#what-you-can-do">What you can do</a> &nbsp;·&nbsp;
+  <a href="#what-this-fork-adds">What this fork adds</a> &nbsp;·&nbsp;
   <a href="#honest-comparison">Honest comparison</a> &nbsp;·&nbsp;
   <a href="#for-developers">For developers</a>
 </p>
 
 <p align="center">
-  <img src="imgs/screenshot/stemdeck.png" alt="The StemDeck studio: a song split into vocals, drums, bass, guitar, piano and other, each on its own lane" width="100%">
+  <img src="imgs/screenshot/stemdeck.png" alt="The StemDeck studio: a song split into vocals, drums, bass, guitar, piano and other lanes, with section blocks above the waveforms, the Tempo tab open on the right and the footer transport below" width="100%">
 </p>
 
-StemDeck splits a song into up to six stems, vocals, drums, bass, guitar, piano and other, and opens them in a studio where you can mute, solo, slow down, loop, change the key and play along with a click. Drop in an audio file or paste a YouTube or SoundCloud link. Separation runs on your own machine, and StemDeck does not upload your audio.
+StemDeck splits a song into up to six stems, vocals, drums, bass, guitar, piano and other, and opens them in a studio where you can mute, solo, slow down, loop, change the key, play along with a click and record yourself over the band. Drop in an audio file or paste a YouTube or SoundCloud link. Separation runs on your own machine, and StemDeck does not upload your audio.
+
+This repository is a fork of [StemDeck](https://github.com/stemdeckapp/stemdeck), the original project. It adds a redesigned desktop layout, setlists and Up Next, Stage mode, song versions, recorded takes and more; see [What this fork adds](#what-this-fork-adds). The fork publishes no releases or container images: you run it from source or build the Docker image yourself.
 
 > **A separation tool, not a downloader.** StemDeck is for processing audio you have the right to use. What you import, and the stems made from it, are saved in your library folder on the machine that runs StemDeck; StemDeck does not upload or share them. See the [Disclaimer](#disclaimer).
 
 
-<a name="download"></a>
+<a name="run-it"></a>
 
-## <img src="imgs/readme/download.svg" width="26" align="top" alt=""> Download
+## <img src="imgs/readme/download.svg" width="26" align="top" alt=""> Run it
 
-Each link downloads the latest release. [Release notes](https://github.com/stemdeckapp/stemdeck/releases/latest) · [Every version](https://github.com/stemdeckapp/stemdeck/releases)
-
-| Platform | NVIDIA, AMD (Linux) or Apple Silicon | Everything else |
-|---|---|---|
-| <img src="imgs/readme/os-windows.svg" width="16" align="top" alt=""> &nbsp;**Windows** | [NVIDIA GPU](https://github.com/stemdeckapp/stemdeck/releases/latest/download/StemDeck-Windows-x64.NVIDIA.zip) | [No NVIDIA GPU](https://github.com/stemdeckapp/stemdeck/releases/latest/download/StemDeck-Windows-x64.zip) |
-| <img src="imgs/readme/os-apple.svg" width="16" align="top" alt=""> &nbsp;**macOS** | [Apple Silicon (M1 and later)](https://github.com/stemdeckapp/stemdeck/releases/latest/download/StemDeck-macOS-arm64.dmg) | [Intel Mac](https://github.com/stemdeckapp/stemdeck/releases/latest/download/StemDeck-macOS-x64.dmg) |
-| <img src="imgs/readme/os-linux.svg" width="16" align="top" alt=""> &nbsp;**Linux** | [NVIDIA or AMD GPU](https://github.com/stemdeckapp/stemdeck/releases/latest/download/StemDeck-Linux-x64.NVIDIA.tar.gz) | [No NVIDIA or AMD GPU](https://github.com/stemdeckapp/stemdeck/releases/latest/download/StemDeck-Linux-x64.tar.gz) |
-
-<img src="imgs/readme/os-docker.svg" width="16" align="top" alt=""> &nbsp;**Docker / Unraid:** [`ghcr.io/stemdeckapp/stemdeck:latest`](https://github.com/stemdeckapp/stemdeck/pkgs/container/stemdeck). It runs on the CPU as it is; add `--runtime=nvidia` to use an NVIDIA GPU. On Unraid, search "StemDeck" in Apps.
-
-<details>
-<summary><b>What's new in 0.20.0</b></summary>
-
-<br>
-
-- **Guide.** A new button in the left rail turns the studio into its own manual: point at anything to see what it does, and every number in the song facts says what it measures.
-- **The Trash.** A count on its icon, hold a song for a second to bring it back, and pick several at once with Ctrl or Shift.
-- **Deleting a song while it extracts stops it,** and keeps its files until you empty the Trash.
-- **Imports stay in the background:** the song you have open stays open.
-- **Portable Windows installs** in a folder they cannot write to now say so clearly.
-
-All of it, with credits to the people who reported each problem, is in the [release notes](https://github.com/stemdeckapp/stemdeck/releases/latest).
-
-</details>
-
-<details>
-<summary><b>Installing, per platform</b></summary>
-
-<br>
-
-**Windows and Linux.** Unzip, then run `StemDeck.exe` (Windows) or `StemDeck` (Linux). No installer and nothing else to install. Put the folder somewhere you can write to, such as `C:\StemDeck`: a portable StemDeck keeps its runtime, models and settings in a `data` folder beside it, so it cannot run from Program Files. The first launch downloads FFmpeg and the separation model, and on an NVIDIA card (or, on Linux, an AMD card ROCm supports, such as the RX 7000 and RX 9000 series) sets up GPU support; later launches start in seconds.
-
-**macOS.** Open the DMG and drag StemDeck to Applications. StemDeck is not code-signed yet, so clear the quarantine flag once, or macOS will say the app is damaged:
+**From source, on Linux or macOS.** You need Python 3.12, `ffmpeg` and [uv](https://github.com/astral-sh/uv); `./run.sh setup` installs `ffmpeg` and uv for you with Homebrew or `apt-get`.
 
 ```sh
-xattr -dr com.apple.quarantine /Applications/StemDeck.app
+git clone https://github.com/PinetheApple/stemdeck stemdeck && cd stemdeck
+./run.sh setup     # installs ffmpeg + uv, runs uv sync
+./run.sh start
 ```
 
-The first launch downloads the runtime and the model. Apple Silicon separates on its built-in GPU.
+Open <http://localhost:8000>. `./run.sh start` also serves https on port 8444 with a self-signed certificate it makes once, so a phone on your network can open `https://<computer's address>:8444`. The first separation downloads the separation model (about 170 MB).
 
-**Docker and Unraid.** See [Build from source](docs/build-from-source.md#docker) for the `docker run` line, GPU passthrough and the Unraid volume mapping.
+**With Docker.** Build the image from this repository and start it:
 
-**Updates.** The desktop app tells you when a new version is out and installs it for you.
+```sh
+docker compose -f build/docker-compose.yml up --build
+```
 
-</details>
+Stems land in `./jobs/` beside the repository. It runs on the CPU as it is; for an NVIDIA GPU on Linux, use the `docker run` line in Build from source.
+
+[Build from source](docs/build-from-source.md) has Windows, AMD GPUs (ROCm), NVIDIA RTX 50 series cards, the `docker run` line and every `run.sh` command. [Configuration](docs/configuration.md) covers serving phones and other computers over https.
 
 <a name="what-you-can-do"></a>
 
@@ -110,47 +61,92 @@ The first launch downloads the runtime and the model. Apple Silicon separates on
 ### <img src="imgs/readme/stems.svg" width="22" align="top" alt=""> Split any song
 
 - **Up to six stems** with Meta's open Demucs model: vocals, drums, bass, guitar, piano and other.
-- **Lead and backing vocals** as separate lanes, on demand (not on Intel Macs).
-- **Files or links:** MP3, WAV, FLAC, OGG, Opus, M4A and MP4, or a YouTube or SoundCloud link.
+- **Lead and backing vocals** as separate lanes, on demand.
+- **Files or links:** MP3, WAV, FLAC, OGG, Opus, M4A and MP4, or a YouTube or SoundCloud link. **Add song** in the top bar takes links, files or a whole folder, and lets you review a batch before it is queued.
 - **Search without leaving the app:** YouTube songs and playlists, and SoundCloud, with a preview.
-- **Pick only what you need** before you extract.
+- **Pick only what you need** before you extract, and **Extract more stems** later: the new stems are saved as a new version of the song.
 - **Whole YouTube playlists** go into an import queue and run one after another.
 
 ### <img src="imgs/readme/sliders.svg" width="22" align="top" alt=""> Practice with it
 
-- **Mute or solo** any part, and set each one's volume.
-- **Slow it down** to half speed, or anywhere from 0.50x to 0.99x, without changing the pitch.
-- **Loop the hard part**, by dragging across the waveform.
+- **Mute or solo** any part, and set each one's volume and EQ on a graph, per lane or on the master.
+- **My part:** pick your instrument once, then switch between **Full band**, **Without me** and **Only me**.
+- **Slow it down** anywhere from 0.50x to 1.00x without changing the pitch.
+- **Loop the hard part** by dragging across the waveform, from a section block, or by typing exact loop times.
 - **Change the key**, of the whole song or of one part.
-- **Play with a click** that follows the song, with a count-in, any beats per bar and groupings such as 3+2+2.
+- **Play with a click** that follows the song, with a count-in, a choice of click sounds, any beats per bar and groupings such as 3+2+2. **Constant tempo** keeps a steady grid; **Follow the band** follows the detected beats.
 - **Fix the beat grid** when the click drifts: move, add or remove beats and mark the bar lines.
+- **Record yourself** over the song: add recording tracks, keep several takes per track, and measure the input latency with **Test latency** in Settings, Recording.
 
 ### <img src="imgs/readme/gauge.svg" width="22" align="top" alt=""> Know the song
 
 - **Key, tempo and loudness,** found for you.
-- **Sections** such as verse, chorus and solo, detected for you (experimental) or marked by hand.
+- **Sections** such as verse, chorus and solo, detected for you (experimental) or marked by hand, as blocks you can move, resize and loop.
 - **Synced lyrics** from LRCLIB, with timing you can fix by tapping along. With an NVIDIA GPU, or an AMD one on Linux, StemDeck can also write them down from the vocals when none are found.
 - **Song and artist details** from MusicBrainz, Wikipedia and, optionally, Discogs.
 
+### <img src="imgs/readme/person.svg" width="22" align="top" alt=""> Play a set
+
+- **Setlists and Favorites** in the sidebar, beside Recently played and the import queue.
+- **Up Next** queues songs to play after this one; save it as a setlist, or reorder it by dragging.
+- **Repeat** in the footer repeats the song or the queue; a setlist plays on to its end, then starts over.
+- **Stage mode** (F) fills the screen for playing along: **Play along** shows the beat, sections and mixer, **Sing along** shows the lyrics word by word.
+
+<p align="center">
+  <img src="imgs/screenshot/stage.png" alt="Stage mode in the Play along look: the current section in large type, the next section and tempo, the mixer with My part, and the song's section blocks over the waveform" width="100%">
+</p>
+
 ### <img src="imgs/readme/export.svg" width="22" align="top" alt=""> Keep and share
 
-- **Export** what you hear as one file, every part as a `.zip`, only the looped part, or, when the song came with a video, a video with the original picture. Add the click or a count-in if you like.
-- **Drag a stem or a loop** from the desktop app straight into your other music software.
+- **Export** what you hear as WAV, MP3, FLAC or OGG, every part as a `.zip`, only the looped part, or, when the song came with a video, an MP4 with the original picture. Add the click or a count-in, and master the mix to a loudness target if you like.
+- **Export for Another Player** packs stems, beats, lyrics and the mix into one [song bundle](docs/song-bundle.md).
+- **Browse library** (Ctrl K): sort by date added, title, artist, length, tempo, key or your own drag order (My order), filter by favorites, tempo or major and minor keys, show a grid or a list, and select several songs to change them together.
 - **A library** with colored folders, tags you can search by (`#tag`), favorites, and a Trash that only deletes when you empty it.
+
+<p align="center">
+  <img src="imgs/screenshot/library.png" alt="Browse library as a grid of songs, with Favorites, setlists and folders on the left and search, sort, filter and Select along the top" width="100%">
+</p>
 
 ### <img src="imgs/readme/eye.svg" width="22" align="top" alt=""> It explains itself
 
-Click **Guide** in the left rail and point at anything. Every button, lane control and number says what it does, in plain words. While Guide is on, clicks explain instead of acting, so nothing happens by accident.
+Click **Guide** in the top bar and point at anything. Every button, lane control and number says what it does, in plain words. While Guide is on, clicks explain instead of acting, so nothing happens by accident.
 
 ### <img src="imgs/readme/phone.svg" width="22" align="top" alt=""> On your phone too
 
-Turn on **Make StemDeck available on your network** in Settings and scan the QR code. Your phone opens your library and mixer over your own Wi-Fi, with speed and key controls. No app store, no cloud.
+Turn on **Make StemDeck available on your network** in Settings and scan the QR code. Your phone opens your library and mixer over your own Wi-Fi, with speed, key and Repeat controls. No app store, no cloud.
 
 <p align="center">
-  <b>Windows, Linux and macOS</b> &nbsp;·&nbsp; <b>Docker and Unraid</b> &nbsp;·&nbsp; <b>11 languages</b><br>
+  <img src="imgs/screenshot/phone.png" alt="StemDeck on a phone: the open song with play, Repeat, speed and key controls above the stem mixer" width="300">
+</p>
+
+### <img src="imgs/readme/zap.svg" width="22" align="top" alt=""> Make it yours
+
+**Settings, Appearance** offers three color themes, seven fonts, and a cover colour wash that tints the studio with the colours of the song's cover. The interface is in 11 languages:
+
+<p align="center">
   <sub>English · Deutsch · Español · Français · Bahasa Indonesia · 日本語 · 한국어 · Polski · Português (Brasil) · Português (Portugal) · 简体中文</sub>
 </p>
 
+
+<a name="what-this-fork-adds"></a>
+
+## <img src="imgs/readme/link.svg" width="26" align="top" alt=""> What this fork adds
+
+Changes since the fork from StemDeck 0.20.0:
+
+- **A redesigned desktop layout:** a top bar with Add songs, Guide, Alerts and Settings in place of the icon rail; a collapsible sidebar with Browse library, Importing, Favorites, Setlists, Recently played and Trash; resizable columns; stem lanes with their controls in the lane headers; a footer with the transport, Record, and a practice group of Repeat, Loop, Speed, Key and Click; song tools in tabs (Lyrics, Up Next, Tempo, EQ, Details, with More for tabs that do not fit).
+- **Browse library** with sort, filter, My order (kept on the server, shared by every device), grid and list views, multi-select, one song menu everywhere with right-click and Undo, and the import queue as a view.
+- **Setlists, Up Next and Repeat,** including setlists made from folders and folders made from setlists.
+- **Previous and Next** through play history, and **Back** and **Forward** (Alt ← and Alt →) through the songs you looked at.
+- **Stage mode** with Play along and Sing along looks.
+- **My part,** section blocks with loop from the block, and exact loop times.
+- **Song versions** and **Extract more stems**, using the audio the song was separated from.
+- **Recorded takes** on recording tracks, mixed into exports.
+- **A constant-tempo beat grid** with a follow-the-band mode, tempo tools and click sounds.
+- **A graph EQ** per lane and on the master, with suggested settings, and loudness-target mastering for exports.
+- **Song bundle export** for other players, and MP3 stem storage as an option.
+- **Settings with Appearance,** themes and fonts.
+- **https by default in `run.sh`**, with a certificate made once and then reused.
 
 
 <a name="honest-comparison"></a>
@@ -171,22 +167,11 @@ StemDeck is not trying to beat the commercial stem-separation services. It cover
 | **Speed** | Depends on your hardware: fast on a GPU, slow on a CPU | Fast on any hardware |
 | **Many songs at once** | An import queue and whole playlists, run one after another | Varies by service and plan |
 | **Phone** | Your phone opens StemDeck over your own Wi-Fi; no app store app | Some offer mobile apps |
-| **Practice tools** | Speed, key change, loops, click track with count-in, synced lyrics; no chord detection | Varies by product; often chords and more |
-| **Polish** | A one-person open-source project | Polished, production-grade apps |
+| **Practice tools** | Speed, key change, loops, click track with count-in, synced lyrics, recording; no chord detection | Varies by product; often chords and more |
+| **Setup** | Run from source or build the Docker image yourself; no installer | Install an app or open a website |
 | **Source code** | Open source, forkable, self-hostable | Closed |
 
-If you need the best quality, speed on any machine, or a store-bought phone app, the commercial products are worth the money. If you want stems for practice and study, keep your audio private, and like software with no strings attached, StemDeck is enough.
-
-
-## <img src="imgs/readme/zap.svg" width="26" align="top" alt=""> Star history
-
-<a href="https://www.star-history.com/?repos=stemdeckapp%2Fstemdeck&type=date&legend=top-left">
- <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=stemdeckapp/stemdeck&type=date&theme=dark&legend=top-left&sealed_token=ZCLzbiDb9k7qGcBlGZ4Y7ztZz0mepkiAVraLOc4qeVQjSM_MfPIQD7P9n2wvwBM8mw8EKfkSAQfM2vByzi3mEPklzgSWtYnVzZsfexzb7LxwoATlrgSmWesQiwczpg4xa32nF4_Np1Qpe62s5eFsl0o46JzPuwwd5M6pwShbj1PfDMFD4b0Yuu0jH3rD" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=stemdeckapp/stemdeck&type=date&legend=top-left&sealed_token=ZCLzbiDb9k7qGcBlGZ4Y7ztZz0mepkiAVraLOc4qeVQjSM_MfPIQD7P9n2wvwBM8mw8EKfkSAQfM2vByzi3mEPklzgSWtYnVzZsfexzb7LxwoATlrgSmWesQiwczpg4xa32nF4_Np1Qpe62s5eFsl0o46JzPuwwd5M6pwShbj1PfDMFD4b0Yuu0jH3rD" />
-   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=stemdeckapp/stemdeck&type=date&legend=top-left&sealed_token=ZCLzbiDb9k7qGcBlGZ4Y7ztZz0mepkiAVraLOc4qeVQjSM_MfPIQD7P9n2wvwBM8mw8EKfkSAQfM2vByzi3mEPklzgSWtYnVzZsfexzb7LxwoATlrgSmWesQiwczpg4xa32nF4_Np1Qpe62s5eFsl0o46JzPuwwd5M6pwShbj1PfDMFD4b0Yuu0jH3rD" />
- </picture>
-</a>
+If you need the best quality, speed on any machine, an installer or a store-bought phone app, the commercial products are worth the money. If you want stems for practice and study, keep your audio private, and like software with no strings attached, StemDeck is enough.
 
 
 <a name="for-developers"></a>
@@ -195,19 +180,22 @@ If you need the best quality, speed on any machine, or a store-bought phone app,
 
 | Page | What it covers |
 |---|---|
-| **[Build from source](docs/build-from-source.md)** | The macOS app, a web server on any platform, Docker and Unraid |
+| **[Build from source](docs/build-from-source.md)** | A web server on any platform, Docker, and the macOS app |
 | **[Configuration](docs/configuration.md)** | Environment variables, and serving other devices over https |
 | **[HTTP API](docs/api.md)** | The endpoints the web app uses |
+| **[Recorded takes](docs/takes.md)** | How takes are stored, timed and served |
+| **[Song bundle](docs/song-bundle.md)** | The format of Export for Another Player |
 | **[How it works](docs/how-it-works.md)** | Where your data goes, logs, the registry and other internals |
 | **[Troubleshooting](docs/troubleshooting.md)** | Common problems, and what lives where on disk |
 | **[Model licenses](docs/models.md)** | Where each machine-learning model's license comes from |
+| **[Contributing](CONTRIBUTING.md)** | How changes are proposed, tested and reviewed |
 
 <details>
 <summary><b>Built with</b></summary>
 
 <br>
 
-StemDeck is built on **[Python 3.12](https://python.org)** managed via **[uv](https://github.com/astral-sh/uv)**, with a **[FastAPI](https://fastapi.tiangolo.com)** backend serving REST and Server-Sent Events. Stem separation uses **[Demucs](https://github.com/facebookresearch/demucs)** (`htdemucs_6s`), Meta AI's open-source 6-stem neural network. The optional on-demand lead/backing vocal split runs the UVR-MDX-NET Karaoke 2 model via **[audio-separator](https://github.com/nomadkaraoke/python-audio-separator)**, trained as part of the **[Ultimate Vocal Remover](https://github.com/Anjok07/ultimatevocalremovergui)** project by Anjok07. YouTube audio is fetched via **[yt-dlp](https://github.com/yt-dlp/yt-dlp)**; transcoding and mixing use **[FFmpeg](https://ffmpeg.org)**. BPM detection and key analysis run on **[librosa](https://librosa.org)**; loudness measurement uses **[pyloudnorm](https://github.com/csteinmetz1/pyloudnorm)** (ITU-R BS.1770). The macOS and Windows desktop shells are **[Tauri v2](https://tauri.app)** (Rust/WKWebView on macOS, Rust/WebView2 on Windows). The frontend is vanilla JS with the Web Audio API, no framework and no build step; waveforms are rendered on `<canvas>` using min/max sample rendering.
+StemDeck is built on **[Python 3.12](https://python.org)** managed via **[uv](https://github.com/astral-sh/uv)**, with a **[FastAPI](https://fastapi.tiangolo.com)** backend serving REST and Server-Sent Events. Stem separation uses **[Demucs](https://github.com/facebookresearch/demucs)** (`htdemucs_6s`), Meta AI's open-source 6-stem neural network. The optional on-demand lead/backing vocal split runs the UVR-MDX-NET Karaoke 2 model via **[audio-separator](https://github.com/nomadkaraoke/python-audio-separator)**, trained as part of the **[Ultimate Vocal Remover](https://github.com/Anjok07/ultimatevocalremovergui)** project by Anjok07. Lyrics are transcribed with **[Whisper](https://github.com/openai/whisper)**. YouTube audio is fetched via **[yt-dlp](https://github.com/yt-dlp/yt-dlp)**; transcoding and mixing use **[FFmpeg](https://ffmpeg.org)**. BPM detection and key analysis run on **[librosa](https://librosa.org)**; loudness measurement uses **[pyloudnorm](https://github.com/csteinmetz1/pyloudnorm)** (ITU-R BS.1770). The frontend is vanilla JS with the Web Audio API, no framework and no build step; waveforms are rendered on `<canvas>` using min/max sample rendering. The repository also holds a **[Tauri v2](https://tauri.app)** desktop shell.
 
 *Thanks to the creators and maintainers of all the open-source libraries that make StemDeck possible.*
 
@@ -231,26 +219,11 @@ The author(s) of StemDeck provide this software "as is", without warranty of any
 
 StemDeck is free software under the [GNU Affero General Public License v3.0 only](LICENSE) (AGPL-3.0-only). You may use, study, change and share it. If you change it and let other people use your version over a network, the AGPL asks you to offer them its source code too; the About dialog links to the source for that reason.
 
-Releases up to and including 0.20.0 were published under Apache-2.0, and copies received under those terms keep them.
+StemDeck releases up to and including 0.20.0 were published under Apache-2.0, and copies received under those terms keep them. This fork is AGPL-3.0-only.
 
-Every download ships StemDeck's own `LICENSE.txt`, a `THIRD_PARTY_NOTICES.txt` and a `licenses/` folder. `licenses/INDEX.txt` lists each packaged Python dependency with its version and license, and each one's full license text sits beside it. That inventory is generated from the packaged interpreter at build time, so it describes what actually shipped rather than what was expected to.
-
-FFmpeg is a GPL build. StemDeck downloads it and runs it as a separate executable, so it does not change StemDeck's own license, and `THIRD_PARTY_NOTICES.txt` carries the written offer of source for the exact build your platform receives.
+StemDeck runs FFmpeg as a separate program, so FFmpeg's own license does not change StemDeck's.
 
 
-## <img src="imgs/readme/globe.svg" width="26" align="top" alt=""> Community
+## <img src="imgs/readme/globe.svg" width="26" align="top" alt=""> Contributing
 
-Questions, ideas and show-and-tell are all welcome.
-
-<div align="center">
-  <a href="https://github.com/stemdeckapp/stemdeck"><img src="https://img.shields.io/badge/GitHub-stemdeckapp-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a>
-  <a href="https://discord.gg/YhCKsjhcwB"><img src="https://img.shields.io/badge/Discord-Join-5865F2?style=flat-square&logo=discord&logoColor=white" alt="Discord"></a>
-  <a href="https://www.reddit.com/r/StemDeckApp/"><img src="https://img.shields.io/badge/Reddit-r%2FStemDeckApp-FF4500?style=flat-square&logo=reddit&logoColor=white" alt="Reddit"></a>
-  <a href="https://www.instagram.com/stemdeck"><img src="https://img.shields.io/badge/Instagram-stemdeck-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram"></a>
-  <a href="https://x.com/StemDeckApp"><img src="https://img.shields.io/badge/X-StemDeckApp-000000?style=flat-square&logo=x&logoColor=white" alt="X"></a>
-  <a href="https://stemdeck.app"><img src="https://img.shields.io/badge/Website-stemdeck.app-000000?style=flat-square&logo=safari&logoColor=white" alt="Website"></a>
-</div>
-
-## <img src="imgs/readme/link.svg" width="26" align="top" alt=""> Contributing
-
-Issues, feature suggestions and pull requests are welcome. See the [open issues](https://github.com/stemdeckapp/stemdeck/issues) for what is planned, and [Build from source](docs/build-from-source.md) to run it yourself.
+Bug reports, feature suggestions and pull requests are welcome in the [issues](https://github.com/PinetheApple/stemdeck/issues) of this fork. See [Contributing](CONTRIBUTING.md) for how changes are tested and reviewed, and [SECURITY.md](SECURITY.md) to report a security problem.

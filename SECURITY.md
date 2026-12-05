@@ -1,36 +1,21 @@
 # Security Policy
 
-## Supported Versions
+## Supported versions
 
-StemDeck is in active alpha. Only the latest release receives security fixes -
-there are no long-term-support branches yet. Please update to the newest
-release before reporting an issue.
+This fork publishes no releases. Security fixes land on `main`; update your checkout or rebuild your Docker image to get them.
 
-| Version         | Supported |
-| --------------- | --------- |
-| Latest release  | Yes       |
-| Any older build | No        |
+## Reporting a vulnerability
 
-## Reporting a Vulnerability
-
-Please report security issues privately, not in a public issue. Open the
-repository's **Security** tab and click **Report a vulnerability** (GitHub
-Private Vulnerability Reporting). This keeps the details private until a fix is
-available.
+Please report security issues privately, not in a public issue with the details. Open an [issue](https://github.com/PinetheApple/stemdeck/issues) titled "Security contact request" that says only that you have a report, and the maintainer will arrange a private channel for the details.
 
 Include where you can:
 
-- Affected version and operating system
+- The commit you tested and your operating system
 - Steps to reproduce
 - Impact (what an attacker could do)
 - Any relevant logs or proof of concept
 
-What to expect:
-
-- Acknowledgement within about 5 business days (best-effort; small team).
-- We confirm the report, assess severity, and keep you updated.
-- Fixes ship in the next release. We credit reporters unless you prefer not to
-  be named.
+Reports are acknowledged on a best-effort basis. Reporters are credited unless they prefer not to be named.
 
 ## Scope and threat model
 
@@ -45,13 +30,11 @@ see [Who can reach StemDeck](docs/configuration.md#who-can-reach-stemdeck).
 We are most interested in reports about:
 
 - Malicious media files or URLs (SSRF, command or argument injection)
-- Cross-site scripting (XSS) or Content-Security-Policy bypass in the desktop
-  webview
+- Cross-site scripting (XSS) or Content-Security-Policy bypass
 - Path traversal in the backend file APIs
-- Integrity of downloaded binaries (FFmpeg, the runtime pack)
+- Integrity of downloaded binaries (FFmpeg, models)
 
 ## Good-faith research
 
 We will not pursue action against good-faith security research that respects
-user privacy and avoids data destruction or service disruption. Thank you for
-helping keep StemDeck users safe.
+user privacy and avoids data destruction or service disruption.
